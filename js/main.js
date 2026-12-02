@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var CFG = window.EKRANK_CONFIG || {};
-  var WA = CFG.whatsapp || '917331120766';
+  var WA = CFG.whatsapp || '918897698866';
   var dl = (window.dataLayer = window.dataLayer || []);
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var $ = function (s, r) { return (r || document).querySelector(s); };
@@ -258,7 +258,7 @@
       if (anyOk || CFG.openWhatsAppOnSubmit !== false) {
         showSuccess();
       } else {
-        formErr.innerHTML = 'We couldn’t send that just now. Please <a href="' + waLink + '" target="_blank" rel="noopener">send it on WhatsApp</a> or call +91 73311 20766.';
+        formErr.innerHTML = 'We couldn’t send that just now. Please <a href="' + waLink + '" target="_blank" rel="noopener">send it on WhatsApp</a> or call +91 88976 98866.';
         formErr.hidden = false;
       }
     });

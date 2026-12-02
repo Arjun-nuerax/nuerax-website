@@ -8,7 +8,7 @@ window.EKRANK_CONFIG = {
   leadWebhook: '',
 
   // WhatsApp number (country code + number, digits only). Used for the demo form and all WhatsApp buttons.
-  whatsapp: '917331120766',
+  whatsapp: '918897698866',
 
   // Open WhatsApp with the lead details pre-filled after the form is submitted (as in the design).
   openWhatsAppOnSubmit: true,
