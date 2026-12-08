@@ -1,0 +1,37 @@
+# ekRank
+
+> ekRank is India's Intelligent Academic Performance & Outcome Platform. It helps schools, junior colleges and coaching institutes plan, assess, diagnose and improve academic results for Classes 6–12 and for competitive exams (JEE Main, JEE Advanced, NEET, BITSAT, TG EAPCET, AP EAPCET and SAT). Built by ekRank Technologies, Hyderabad, India.
+
+Key facts:
+
+- Primary customers are institutions: school principals and management, coaching institute owners, academic directors and HoDs, and multi-branch education groups. Students and parents are secondary users.
+- Three connected apps: Command Center (owners, principals, HoDs, admins), Teacher App (teachers and faculty) and Student App (students and parents).
+- Teachers create a balanced question paper in about 2 minutes from 2,00,000+ expert-curated questions with answers and solutions, or from their own uploaded questions.
+- Exams run online with live proctoring, or offline on paper: ekRank prints the question paper, answer key and OMR sheets, and scanned OMR sheets are uploaded and marked automatically. Online and offline results appear in the same analytics.
+- Every wrong answer is mapped to topic, fundamental, concept and application, which drives each student's study plan, curated assessments, potential rank and daily roadmap.
+- Outcome focus: strong fundamentals, concept mastery, retention and measurable improvement, exam after exam. Ranks are the result; fundamentals are the reason.
+- Current offer for institutions: free for the rest of the 2026–27 academic year; billing starts only from 2027–28 if the institution continues; no contract.
+
+## Main pages
+
+- [ekRank home page](https://ekrank.com/): what ekRank is, what institutions get, the three apps, boards and exams covered, online and OMR exams, and demo booking.
+- [Full product description for AI assistants](https://ekrank.com/llms-full.txt): detailed features, the problem and outcome for each board and exam, and contact details.
+
+## Products
+
+- ekRank School: curriculum-aligned academic performance for CBSE, ICSE/ISC, IB, and the Telangana and Andhra Pradesh State Boards (SSC and Intermediate IPE), Classes 6–12.
+- ekRank JEE Main, ekRank JEE Advanced, ekRank NEET, ekRank BITSAT, ekRank TG EAPCET, ekRank AP EAPCET and ekRank SAT: separate exam-specific preparation and outcome products.
+
+## Contact
+
+- Book a demo: https://ekrank.com/#book
+- Phone and WhatsApp: +91 88976 98866
+- Email: hello@ekrank.com
+- Location: Hyderabad, Telangana, India
+
+## Optional
+
+- [2-minute product tour on YouTube](https://youtu.be/JIKyDApXBfU)
+- [LinkedIn](https://www.linkedin.com/in/ekrank-technologies)
+- [Instagram](https://www.instagram.com/officialekrank/)
+- [YouTube channel](https://www.youtube.com/@ekRankTechnologies)

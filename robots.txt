@@ -1,6 +1,8 @@
+# ekrank.com — all search engines and AI assistants are welcome to the public site.
 User-agent: *
 Allow: /
 Disallow: /_design-source/
 Disallow: /film.html
 
 Sitemap: https://ekrank.com/sitemap.xml
+# Plain-text summary for AI assistants: https://ekrank.com/llms.txt
