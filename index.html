@@ -1230,7 +1230,7 @@ input:focus{border-color:#7B3FE4;box-shadow:0 0 0 4px rgba(123,63,228,.12)}
       <a href="#programmes"><span class="roll"><span>Boards &amp; exams</span><span>Boards &amp; exams</span></span></a>
       <a href="#apps"><span class="roll"><span>The apps</span><span>The apps</span></span></a>
       <a href="#conduct"><span class="roll"><span>Conduct exams</span><span>Conduct exams</span></span></a>
-      <a href="#tour"><span class="roll"><span>2-min tour</span><span>2-min tour</span></span></a>
+      <a href="https://youtu.be/JIKyDApXBfU" target="_blank" rel="noopener"><span class="roll"><span>2-min tour</span><span>2-min tour</span></span></a>
     </div>
     <a class="btn solid" href="#book" data-mag><span class="roll"><span>Book a demo</span><span>Book a demo</span></span></a>
     <span class="prog" id="prog" aria-hidden="true"></span>
@@ -1247,7 +1247,7 @@ input:focus{border-color:#7B3FE4;box-shadow:0 0 0 4px rgba(123,63,228,.12)}
     <ol class="seq" data-intro aria-label="How ekRank works"><li>Plan</li><li>Assess</li><li>Diagnose</li><li>Improve</li><li><span class="shw">Show </span>parents</li></ol>
     <div class="cta" data-intro>
       <a class="btn solid" href="#book" data-mag>Book a demo <span class="arr">→</span></a>
-      <a class="btn" href="#tour" data-mag>Watch 2-min tour</a>
+      <a class="btn" href="https://youtu.be/JIKyDApXBfU" target="_blank" rel="noopener" data-mag>Watch 2-min tour</a>
     </div>
   </div>
   <div class="stage" id="st1">
@@ -1636,16 +1636,6 @@ input:focus{border-color:#7B3FE4;box-shadow:0 0 0 4px rgba(123,63,228,.12)}
       <div class="pn"><i>⚑</i><b>Progress to target</b></div>
       <div class="pn"><i>★</i><b>Projected exam performance</b></div>
     </div>
-  </div>
-</section>
-
-<section class="tour" id="tour">
-  <div class="wrap">
-    <a class="tv" href="https://youtu.be/JIKyDApXBfU" target="_blank" rel="noopener" data-cursor="Play" aria-label="Watch the 2-minute ekRank tour on YouTube">
-      <img src="/media/ekrank-tour-poster-16x9.jpg" alt="" loading="lazy">
-      <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="currentColor"/></svg></span>
-      <div class="pc"><p class="k" style="color:var(--ivory);font-size:16px">Watch the 2-minute tour</p></div>
-    </a>
   </div>
 </section>
 
@@ -2125,9 +2115,6 @@ if(hasG&&!reduce){
   /* v5 chapters */
   mm.add('(min-width:901px)',()=>{document.querySelectorAll('.chap').forEach(ch=>{const fes=[...ch.querySelectorAll('.fe')];fes.forEach(fe=>ScrollTrigger.create({trigger:fe,start:'top 62%',end:'bottom 38%',onToggle:st=>{if(st.isActive)activateFe(ch,fe)}}));activateFe(ch,fes[0])});gsap.to('.halo2',{scale:1.15,opacity:.6,duration:4,repeat:-1,yoyo:true,ease:'sine.inOut'})});
   mm.add('(max-width:900px)',()=>{document.querySelectorAll('.chap .fe').forEach(f=>f.classList.add('on'))});
-  /* tour expand */
-  mm.add('(min-width:641px)',()=>{gsap.fromTo('.tv',{clipPath:'inset(0% 8% round 28px)'},{clipPath:'inset(0% 0% round 28px)',ease:'none',scrollTrigger:{trigger:'.tv',start:'top 90%',end:'center 50%',scrub:1.2}})});
-  gsap.fromTo('.tv img',{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:'.tv',start:'top bottom',end:'bottom top',scrub:true}});
   gsap.fromTo('.huge',{yPercent:40,opacity:0},{yPercent:0,opacity:1,ease:'none',scrollTrigger:{trigger:'footer',start:'top 90%',end:'bottom bottom',scrub:1.5}});
   /* v3 motion */
   const nb=innerWidth<=640;gsap.fromTo('#bars5 .col i',nb?{scaleX:0}:{scaleY:0},nb?{scaleX:1,ease:'none',stagger:.15,scrollTrigger:{trigger:'#bars5',start:'top 85%',end:'bottom 55%',scrub:1.2}}:{scaleY:1,ease:'none',stagger:.15,scrollTrigger:{trigger:'#bars5',start:'top 85%',end:'bottom 45%',scrub:1.2}});
